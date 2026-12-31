@@ -1,0 +1,27 @@
+Fortsetzen
+Neues Spiel
+Bestenliste
+Anleitung
+Level %N
+Sammle %N Noten, um das Level zu schaffen.
+Sammle %N Noten oder den geheimen Schlüssel, um das Level zu schaffen.
+Sammle alle Noten, um jedes Level zu schaffen.
+Um Munkiki zu bewegen, drücke 2 zum Vorwärtsgehen, 4 und 6 zum Drehen nach links und rechts und 8 zum Zurückgehen.
+Munkiki springt über kleine Lücken und klettert Stufen hinauf, die einen Block hoch sind.
+Drücke 5, um die Blöcke zu schieben.
+Es gibt vier Arten von Blöcken in diesem Spiel. Zerbrechliche Blöcke kann man mit einem Stock zerschlagen. Drücke 0, um die Blöcke zu schlagen.
+Sprungblöcke lassen dich höher springen.
+Rutschblöcke rutschen weiter und halten erst an einem Hindernis an.
+Wanderblöcke bewegen sich durch das Level.
+Wenn du gefangen bist oder feststeckst, drücke *, um das Spiel im selben Level neu zu starten.
+Um die Welt mit Munkikis Augen zu sehen, drücke #.
+Leben übrig: %N
+Zurück zum Spiel
+Level neu starten
+Spielmenü
+Spiel beenden
+Optionen
+Licht
+Töne
+Aus
+An

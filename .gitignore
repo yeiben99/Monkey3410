@@ -1,0 +1,16 @@
+/qa/
+/release/
+/dist/
+/native/build/
+*.class
+*.jar
+*.jad
+*.rms
+*.exe
+*.dll
+*.zip
+*.pdb
+*.obj
+*.log
+*.pyc
+__pycache__/

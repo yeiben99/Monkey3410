@@ -1,0 +1,85 @@
+Monkey3410  ·  yeiben99
+Munkiki’s Castles para Windows
+Guía de la edición no oficial para Windows 10 y 11 de 64 bits
+
+PRIMEROS PASOS
+
+1. Descomprime el ZIP y abre Monkey3410.exe. Para poner el lanzador en
+   español, cambia el idioma en la esquina inferior derecha.
+2. Arrastra tu JAR a la ventana o pulsa «Seleccionar JAR…». Si actualizas
+   desde una versión anterior, vuelve a seleccionar el original.
+3. Pulsa «Crear y jugar». La próxima vez bastará con «Jugar».
+
+El juego arranca en inglés. Para cambiarlo, entra en Options → Game & sound
+→ Language y elige «Español» con las flechas o la cruceta. También puedes
+pulsar F6 hasta llegar al español. El lanzador recuerda su idioma por separado.
+
+ARCHIVO COMPATIBLE
+
+Necesitas el JAR original 1.06 de Nokia, paquete N, de 32 884 bytes.
+SHA-256 43c4c2cbe12381d7d7abe19bb4c7d80411128f8f81c0cea1ab407eb4580c326a
+
+Puedes cambiar el nombre del archivo. Conserva el original sin modificar ni
+volver a comprimir para futuras actualizaciones. El ZIP incluye el lanzador
+y la documentación. El juego se prepara en tu equipo con .NET Framework 4.8,
+sin instalar Java ni conectarte a internet.
+
+CÓMO JUGAR
+
+Recoge las notas musicales para completar el castillo. Las llaves abren
+castillos secretos y los atajos te llevan al final de un grupo de niveles.
+
+Acción                           Mando                  Teclado
+Avanzar, retroceder y girar      Cruceta o stick izq.   Flechas
+Elegir o empujar un bloque       A                      Intro o espacio
+Golpear con el palo              X                      Z
+Mirar en primera persona         Y                      C
+Poner en pausa                   Start                  P
+Abrir Opciones                   Pulsar el stick der.   Tab
+Volver                           B                      Esc
+
+En Opciones, usa arriba y abajo para elegir una fila e izquierda y derecha
+para cambiar el valor. LB y RB pasan de una categoría a otra. Si te atascas,
+abre la pausa y elige «Reiniciar nivel». En el menú principal, Esc cierra
+el juego.
+
+HISTORIA DEL JUEGO
+
+Entra desde el menú principal o desde Opciones, o pulsa H. Elige un artículo
+con la cruceta o las flechas y pulsa A o Intro. Izquierda y derecha cambian
+de página. Con B o Esc vuelves al índice. Con Y o C cambias de idioma.
+
+La entrada 11 recoge los testimonios de dos usuarios del Nokia 3410 a quienes
+el juego les dejó de abrir. La 12 trata el bloqueo del castillo 15. Consulta
+Historia.md para ver las fuentes y los resultados de las pruebas.
+
+IMAGEN Y RADAR
+
+En Pantalla → Marco del móvil puedes elegir entre el 3410 ampliado, el móvil
+completo y la vista sin marco. La tecla N alterna entre las tres. F9 restaura
+los gráficos originales y desactiva el marco. La portada original dura
+2,5 segundos. La fotografía del 3410 procede del Mobile Phone Museum.
+https://www.mobilephonemuseum.com/phone-detail/nokia-3410
+
+En Radar de objetos puedes fijar el norte arriba o hacer que el mapa gire
+con Munkiki. La flecha indica tu posición. El radar cuenta las notas, llaves,
+atajos y vidas extra que quedan. Activa «Objetos tras muros» para verlos
+también a través de las paredes.
+
+PARTIDAS Y AJUSTES
+
+En Partida → Elegir nivel puedes empezar una partida en cualquier castillo.
+«Borrar progreso» pide confirmación. Si aceptas, se borrarán las partidas,
+los récords y los ajustes que comparte esta versión con la anterior de PC.
+
+Instalación local       %LOCALAPPDATA%\MunkikiRecomp
+Partidas y ajustes      %APPDATA%\MunkikisCastles
+
+ATAJOS OPCIONALES
+
+F1   Guía de botones             F7   Elegir nivel
+F2   Escalado                    F8   Controles
+F3   Resolución                  F9   Restaurar gráficos
+F4   Paleta de colores           F10  Borrar progreso con confirmación
+F5   Radar de objetos            F11  Pantalla completa
+F6   Idioma                      F12  Menús mejorados o LCD

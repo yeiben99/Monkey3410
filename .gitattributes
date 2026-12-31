@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.cmd text eol=crlf
+launcher/*.txt text eol=crlf
+launcher/History.md text eol=crlf
+*.png binary
+*.ico binary
+*.lcd binary
+native/res/lang/* binary

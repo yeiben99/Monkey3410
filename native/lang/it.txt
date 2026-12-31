@@ -1,0 +1,27 @@
+Continua
+Nuova partita
+Record
+Istruzioni
+Livello %N
+Raccogli %N note musicali per completare il livello.
+Raccogli %N note musicali o la chiave segreta per completare il livello.
+Raccogli tutte le note musicali per completare ogni livello.
+Per muovere Munkiki, premi 2 per andare avanti, 4 e 6 per girare a sinistra e a destra e 8 per tornare indietro.
+Munkiki salta i piccoli buchi e sale i gradini alti un blocco.
+Premi 5 per spingere i blocchi.
+In questo gioco ci sono quattro tipi di blocchi. I blocchi fragili si rompono colpendoli con un bastone. Premi 0 per colpire i blocchi.
+I blocchi elastici ti fanno saltare più in alto.
+I blocchi scivolosi scivolano e si fermano solo contro un ostacolo.
+I blocchi mobili si spostano nel livello.
+Se resti intrappolato o bloccato, premi * per ricominciare la partita dallo stesso livello.
+Per vedere il mondo con gli occhi di Munkiki, premi #.
+Vite rimaste: %N
+Torna al gioco
+Rigioca livello
+Menu del gioco
+Termina partita
+Opzioni
+Luci
+Suoni
+No
+Sì

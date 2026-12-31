@@ -1,0 +1,27 @@
+Continuer
+Nouvelle partie
+Meilleurs scores
+Instructions
+Niveau %N
+Ramasse %N notes de musique pour terminer le niveau.
+Ramasse %N notes de musique ou la clé secrète pour terminer le niveau.
+Ramasse toutes les notes de musique pour terminer chaque niveau.
+Pour déplacer Munkiki, appuie sur 2 pour avancer, sur 4 et 6 pour tourner à gauche et à droite et sur 8 pour reculer.
+Munkiki saute par-dessus les petits trous et grimpe les marches d'un bloc de haut.
+Appuie sur 5 pour pousser les blocs.
+Il existe quatre types de blocs dans ce jeu. Les blocs fragiles se cassent en les frappant avec un bâton. Appuie sur 0 pour frapper les blocs.
+Les blocs rebondissants te font sauter plus haut.
+Les blocs glissants glissent et ne s'arrêtent que contre un obstacle.
+Les blocs voyageurs se déplacent dans le niveau.
+Si tu es piégé ou bloqué, appuie sur * pour recommencer la partie au même niveau.
+Pour voir le monde avec les yeux de Munkiki, appuie sur #.
+Vies restantes : %N
+Retour au jeu
+Rejouer le niveau
+Menu du jeu
+Quitter la partie
+Options
+Lumières
+Sons
+Non
+Oui

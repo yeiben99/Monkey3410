@@ -1,0 +1,27 @@
+Continuar
+Nueva partida
+Récords
+Instrucciones
+Nivel %N
+Recoge %N notas musicales para completar el nivel.
+Recoge %N notas musicales o la llave secreta para completar el nivel.
+Para superar un nivel, recoge todas las notas musicales.
+Pulsa 2 para avanzar y 8 para retroceder. Gira a la izquierda con el 4 y a la derecha con el 6.
+Munkiki salta los huecos pequeños y sube escalones de un bloque de altura.
+Ponte frente al bloque y pulsa 5 para empujarlo.
+Pulsa 0 para golpear con el palo. Los bloques frágiles se rompen.
+Los bloques con muelle te impulsan más alto.
+Un bloque deslizante sigue avanzando hasta chocar con un obstáculo.
+Súbete a una plataforma móvil para desplazarte con ella.
+Si te atascas, pulsa * para reiniciar el nivel.
+Pulsa # para mirar en primera persona.
+Vidas: %N
+Volver al juego
+Reiniciar nivel
+Menú principal
+Terminar partida
+Opciones
+Luz de fondo
+Sonido
+No
+Sí
